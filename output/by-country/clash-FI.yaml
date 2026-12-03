@@ -6,29 +6,28 @@ log-level: info
 proxies:
 - name: 🇫🇮 FI 01 - xiaohe
   type: vless
-  server: 45.144.234.157
-  port: 14430
-  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
-  udp: true
-  tls: false
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 45.144.234.157
-- name: 🇫🇮 FI 02 - xiaohe
-  type: vless
-  server: leviko-fi7160.shopingggg.ir
-  port: 2053
-  uuid: 3e8e7ad0-ec18-474c-b17a-d225418218dc
+  server: 45.92.143.1
+  port: 443
+  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
   udp: true
   tls: true
   skip-cert-verify: true
   reality-opts:
-    public-key: Tkkg6_NdththGNMt1e0fPoXL7Fp4N2EvZQST4yarBCM
-  servername: www.google.com
-  client-fingerprint: chrome
+    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
+  servername: 6ff5f9t.fi7.h1clayd.click
+  client-fingerprint: firefox
+- name: 🇫🇮 FI 02 - xiaohe
+  type: vless
+  server: 13.141.36.22
+  port: 443
+  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: 22xmfHwHAOA-iwwNAu31Ok_hSsu_s4GQLXJknDo7WlQ
+  servername: 6ff5f9t.fi7.h1clayd.click
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
