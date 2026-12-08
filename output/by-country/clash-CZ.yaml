@@ -1,0 +1,48 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇨🇿 CZ 01 - xiaohe
+  type: vless
+  server: 2.26.101.36
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇨🇿 CZ 02 - xiaohe
+  type: vless
+  server: 95.182.80.144
+  port: 8443
+  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  reality-opts:
+    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
+  servername: www.speedtest.net
+  client-fingerprint: chrome
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇨🇿 CZ 01 - xiaohe
+  - 🇨🇿 CZ 02 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇨🇿 CZ 01 - xiaohe
+  - 🇨🇿 CZ 02 - xiaohe
+rules:
+- MATCH,PROXIES

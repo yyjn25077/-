@@ -1,0 +1,626 @@
+port: 7890
+socks-port: 7891
+allow-lan: true
+mode: rule
+log-level: info
+proxies:
+- name: 🇱🇻 LV 01 - xiaohe
+  type: vless
+  server: 196.196.5.28
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 02 - xiaohe
+  type: vless
+  server: s3.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: s3.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: s3.plumstatic.com
+- name: 🇱🇻 LV 03 - xiaohe
+  type: vless
+  server: 31.57.26.96
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 04 - xiaohe
+  type: vless
+  server: 31.59.41.193
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 05 - xiaohe
+  type: vless
+  server: 78.17.216.65
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 06 - xiaohe
+  type: vless
+  server: 206.168.215.172
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 07 - xiaohe
+  type: vless
+  server: 91.217.76.192
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 08 - xiaohe
+  type: vless
+  server: 93.152.207.174
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 09 - xiaohe
+  type: vless
+  server: 31.58.137.94
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 10 - xiaohe
+  type: vless
+  server: 138.124.75.161
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 11 - xiaohe
+  type: vless
+  server: 5.175.236.53
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 12 - xiaohe
+  type: vless
+  server: 41.216.182.98
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 13 - xiaohe
+  type: vless
+  server: 194.58.34.139
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 14 - xiaohe
+  type: vless
+  server: 185.242.107.169
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 15 - xiaohe
+  type: vless
+  server: 104.252.127.58
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 16 - xiaohe
+  type: vless
+  server: 31.56.113.17
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 17 - xiaohe
+  type: vless
+  server: 91.211.114.208
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 18 - xiaohe
+  type: vless
+  server: 46.8.236.208
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 19 - xiaohe
+  type: vless
+  server: 95.182.90.125
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 20 - xiaohe
+  type: vless
+  server: 91.204.75.253
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 21 - xiaohe
+  type: vless
+  server: 193.124.22.212
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 22 - xiaohe
+  type: vless
+  server: 31.57.24.217
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 23 - xiaohe
+  type: vless
+  server: 217.177.34.98
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 24 - xiaohe
+  type: vless
+  server: 217.60.60.38
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 25 - xiaohe
+  type: vless
+  server: 85.31.102.163
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 26 - xiaohe
+  type: vless
+  server: 31.57.105.140
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 27 - xiaohe
+  type: vless
+  server: 185.135.86.41
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 28 - xiaohe
+  type: vless
+  server: 188.253.22.211
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 29 - xiaohe
+  type: vless
+  server: 188.253.23.41
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 30 - xiaohe
+  type: vless
+  server: dl.plumstatic.com
+  port: 443
+  uuid: eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: dl.plumstatic.com
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: dl.plumstatic.com
+- name: 🇱🇻 LV 31 - xiaohe
+  type: vless
+  server: 37.203.209.26
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 32 - xiaohe
+  type: vless
+  server: 185.58.115.45
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 33 - xiaohe
+  type: vless
+  server: 81.85.74.208
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 34 - xiaohe
+  type: vless
+  server: 31.57.27.38
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 35 - xiaohe
+  type: vless
+  server: 31.58.77.150
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 36 - xiaohe
+  type: vless
+  server: 94.183.190.163
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 37 - xiaohe
+  type: vless
+  server: 91.186.222.76
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇱🇻 LV 38 - xiaohe
+  type: vless
+  server: 70.34.194.51
+  port: 443
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: aiyawoqushangtoule.dpdns.org
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+proxy-groups:
+- name: PROXIES
+  type: select
+  proxies:
+  - AUTO
+  - 🇱🇻 LV 01 - xiaohe
+  - 🇱🇻 LV 02 - xiaohe
+  - 🇱🇻 LV 03 - xiaohe
+  - 🇱🇻 LV 04 - xiaohe
+  - 🇱🇻 LV 05 - xiaohe
+  - 🇱🇻 LV 06 - xiaohe
+  - 🇱🇻 LV 07 - xiaohe
+  - 🇱🇻 LV 08 - xiaohe
+  - 🇱🇻 LV 09 - xiaohe
+  - 🇱🇻 LV 10 - xiaohe
+  - 🇱🇻 LV 11 - xiaohe
+  - 🇱🇻 LV 12 - xiaohe
+  - 🇱🇻 LV 13 - xiaohe
+  - 🇱🇻 LV 14 - xiaohe
+  - 🇱🇻 LV 15 - xiaohe
+  - 🇱🇻 LV 16 - xiaohe
+  - 🇱🇻 LV 17 - xiaohe
+  - 🇱🇻 LV 18 - xiaohe
+  - 🇱🇻 LV 19 - xiaohe
+  - 🇱🇻 LV 20 - xiaohe
+  - 🇱🇻 LV 21 - xiaohe
+  - 🇱🇻 LV 22 - xiaohe
+  - 🇱🇻 LV 23 - xiaohe
+  - 🇱🇻 LV 24 - xiaohe
+  - 🇱🇻 LV 25 - xiaohe
+  - 🇱🇻 LV 26 - xiaohe
+  - 🇱🇻 LV 27 - xiaohe
+  - 🇱🇻 LV 28 - xiaohe
+  - 🇱🇻 LV 29 - xiaohe
+  - 🇱🇻 LV 30 - xiaohe
+  - 🇱🇻 LV 31 - xiaohe
+  - 🇱🇻 LV 32 - xiaohe
+  - 🇱🇻 LV 33 - xiaohe
+  - 🇱🇻 LV 34 - xiaohe
+  - 🇱🇻 LV 35 - xiaohe
+  - 🇱🇻 LV 36 - xiaohe
+  - 🇱🇻 LV 37 - xiaohe
+  - 🇱🇻 LV 38 - xiaohe
+- name: AUTO
+  type: url-test
+  url: https://www.google.com/generate_204
+  interval: 300
+  proxies:
+  - 🇱🇻 LV 01 - xiaohe
+  - 🇱🇻 LV 02 - xiaohe
+  - 🇱🇻 LV 03 - xiaohe
+  - 🇱🇻 LV 04 - xiaohe
+  - 🇱🇻 LV 05 - xiaohe
+  - 🇱🇻 LV 06 - xiaohe
+  - 🇱🇻 LV 07 - xiaohe
+  - 🇱🇻 LV 08 - xiaohe
+  - 🇱🇻 LV 09 - xiaohe
+  - 🇱🇻 LV 10 - xiaohe
+  - 🇱🇻 LV 11 - xiaohe
+  - 🇱🇻 LV 12 - xiaohe
+  - 🇱🇻 LV 13 - xiaohe
+  - 🇱🇻 LV 14 - xiaohe
+  - 🇱🇻 LV 15 - xiaohe
+  - 🇱🇻 LV 16 - xiaohe
+  - 🇱🇻 LV 17 - xiaohe
+  - 🇱🇻 LV 18 - xiaohe
+  - 🇱🇻 LV 19 - xiaohe
+  - 🇱🇻 LV 20 - xiaohe
+  - 🇱🇻 LV 21 - xiaohe
+  - 🇱🇻 LV 22 - xiaohe
+  - 🇱🇻 LV 23 - xiaohe
+  - 🇱🇻 LV 24 - xiaohe
+  - 🇱🇻 LV 25 - xiaohe
+  - 🇱🇻 LV 26 - xiaohe
+  - 🇱🇻 LV 27 - xiaohe
+  - 🇱🇻 LV 28 - xiaohe
+  - 🇱🇻 LV 29 - xiaohe
+  - 🇱🇻 LV 30 - xiaohe
+  - 🇱🇻 LV 31 - xiaohe
+  - 🇱🇻 LV 32 - xiaohe
+  - 🇱🇻 LV 33 - xiaohe
+  - 🇱🇻 LV 34 - xiaohe
+  - 🇱🇻 LV 35 - xiaohe
+  - 🇱🇻 LV 36 - xiaohe
+  - 🇱🇻 LV 37 - xiaohe
+  - 🇱🇻 LV 38 - xiaohe
+rules:
+- MATCH,PROXIES
