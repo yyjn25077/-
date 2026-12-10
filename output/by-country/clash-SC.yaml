@@ -33,7 +33,7 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 04 - xiaohe
   type: vless
-  server: leviko-de0840.shopingggg.ir
+  server: 45.145.56.45
   port: 443
   uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   udp: true
