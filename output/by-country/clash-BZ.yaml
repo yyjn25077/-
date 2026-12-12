@@ -4,31 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+- name: 🇧🇿 BZ 01 - xiaohe
   type: vless
-  server: 104.17.116.71
-  port: 8443
-  uuid: 50414e45-4c5f-5a45-5553-64fa4cf9e334
+  server: 45.135.235.255
+  port: 443
+  uuid: a3942a63-819f-4a68-bbbd-ffccedb0abd9
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ztzo10e1uczs.pasargad7.workers.dev
+  servername: worker3.wimat94374.workers.dev
   network: ws
   ws-opts:
-    path: /stream/PANEL_ZEUS/64fa4cf9e334/loc-0
+    path: /NxEvrDKOG7eWhZ20?ed=2560
     headers:
-      Host: ztzo10e1uczs.pasargad7.workers.dev
+      Host: worker3.wimat94374.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+  - 🇧🇿 BZ 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷 土耳其 (Turkey) 01 - xiaohe
+  - 🇧🇿 BZ 01 - xiaohe
 rules:
 - MATCH,PROXIES
