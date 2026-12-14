@@ -4,29 +4,31 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇮🇱 IL 01 - xiaohe
+- name: 🇷🇴 RO 01 - xiaohe
   type: vless
-  server: 3642abt.pl4.hopnode.icu
+  server: 45.12.30.196
   port: 443
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
+  uuid: 50414e45-4c5f-5a45-5553-ccc0e8cd3a83
   udp: true
   tls: true
   skip-cert-verify: true
-  reality-opts:
-    public-key: oazeMWo_lIaz0vLo2S6it1rBCangfIW6Rw3c3O-LAAo
-  servername: 3642abt.pl4.hopnode.icu
-  client-fingerprint: firefox
+  servername: fgzb39ezu86s.ycz7syeeu3is.workers.dev
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/ccc0e8cd3a83
+    headers:
+      Host: fgzb39ezu86s.ycz7syeeu3is.workers.dev
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇮🇱 IL 01 - xiaohe
+  - 🇷🇴 RO 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇱 IL 01 - xiaohe
+  - 🇷🇴 RO 01 - xiaohe
 rules:
 - MATCH,PROXIES
