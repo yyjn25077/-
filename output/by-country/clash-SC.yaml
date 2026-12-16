@@ -15,6 +15,15 @@ proxies:
   servername: 45.145.56.78
 - name: 🇸🇨 SC 02 - xiaohe
   type: vless
+  server: 45.145.56.45
+  port: 443
+  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: 45.145.56.78
+- name: 🇸🇨 SC 03 - xiaohe
+  type: vless
   server: 154.218.15.250
   port: 2083
   uuid: 40af9131-d540-448a-bc56-5bba147a1dc3
@@ -27,7 +36,7 @@ proxies:
     path: /
     headers:
       Host: proxy-1cu.pages.dev
-- name: 🇸🇨 SC 03 - xiaohe
+- name: 🇸🇨 SC 04 - xiaohe
   type: vless
   server: 154.211.8.227
   port: 2087
@@ -41,15 +50,6 @@ proxies:
     path: /
     headers:
       Host: proxy-34l.pages.dev
-- name: 🇸🇨 SC 04 - xiaohe
-  type: vless
-  server: 45.145.56.45
-  port: 443
-  uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 45.145.56.78
 proxy-groups:
 - name: PROXIES
   type: select
