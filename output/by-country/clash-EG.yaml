@@ -6,17 +6,6 @@ log-level: info
 proxies:
 - name: 🇪🇬 EG 01 - xiaohe
   type: vmess
-  server: 87.83.235.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
-- name: 🇪🇬 EG 02 - xiaohe
-  type: vmess
   server: 87.83.235.15
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -25,8 +14,8 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
-- name: 🇪🇬 EG 03 - xiaohe
+  servername: 87.83.235.15
+- name: 🇪🇬 EG 02 - xiaohe
   type: vmess
   server: 87.83.235.8
   port: 1270
@@ -37,7 +26,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇪🇬 EG 04 - xiaohe
+- name: 🇪🇬 EG 03 - xiaohe
   type: vmess
   server: 87.83.235.15
   port: 11371
@@ -48,6 +37,17 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: 87.83.235.15
+- name: 🇪🇬 EG 04 - xiaohe
+  type: vmess
+  server: 87.83.235.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
 - name: 🇪🇬 EG 05 - xiaohe
   type: vmess
   server: 87.83.235.15
@@ -58,7 +58,7 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 87.83.235.15
+  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
