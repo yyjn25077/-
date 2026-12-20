@@ -6,7 +6,7 @@ log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
   type: vless
-  server: 104.16.231.132
+  server: 104.16.230.132
   port: 443
   uuid: e4e408d6-0040-4a8f-81a7-ac4297c73a78
   udp: true
