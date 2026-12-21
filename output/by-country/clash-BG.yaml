@@ -16,23 +16,27 @@ proxies:
   skip-cert-verify: true
   servername: 82.22.99.15
 - name: 🇧🇬 BG 02 - xiaohe
-  type: vless
-  server: 78.232.4.117
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+  type: vmess
+  server: 82.22.99.17
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: e2wvh8.qevdul.ir
+  servername: ''
 - name: 🇧🇬 BG 03 - xiaohe
-  type: vless
-  server: 78.232.5.178
-  port: 443
-  uuid: 7b7eb5c3-dc0c-4016-ac34-1aabea0cbe30
+  type: vmess
+  server: 82.22.99.15
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: e2wvh8.qevdul.ir
+  servername: None
 - name: 🇧🇬 BG 04 - xiaohe
   type: ss
   server: 82.22.99.9
