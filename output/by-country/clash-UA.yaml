@@ -5,6 +5,13 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 UA 01 - xiaohe
+  type: ss
+  server: 178.93.231.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇦 UA 02 - xiaohe
   type: vmess
   server: 178.94.237.8
   port: 1270
@@ -14,15 +21,26 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: 178.94.237.8
-- name: 🇺🇦 UA 02 - xiaohe
+  servername: None
+- name: 🇺🇦 UA 03 - xiaohe
   type: ss
-  server: 178.93.231.18
+  server: 178.94.237.9
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇺🇦 UA 03 - xiaohe
+- name: 🇺🇦 UA 04 - xiaohe
+  type: vmess
+  server: 178.94.237.6
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: ''
+- name: 🇺🇦 UA 05 - xiaohe
   type: ss
   server: 194.38.23.137
   port: 51348
@@ -37,6 +55,8 @@ proxy-groups:
   - 🇺🇦 UA 01 - xiaohe
   - 🇺🇦 UA 02 - xiaohe
   - 🇺🇦 UA 03 - xiaohe
+  - 🇺🇦 UA 04 - xiaohe
+  - 🇺🇦 UA 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -45,5 +65,7 @@ proxy-groups:
   - 🇺🇦 UA 01 - xiaohe
   - 🇺🇦 UA 02 - xiaohe
   - 🇺🇦 UA 03 - xiaohe
+  - 🇺🇦 UA 04 - xiaohe
+  - 🇺🇦 UA 05 - xiaohe
 rules:
 - MATCH,PROXIES
