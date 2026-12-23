@@ -13,19 +13,8 @@ proxies:
   udp: true
 - name: 🇷🇴 RO 02 - xiaohe
   type: vmess
-  server: 172.111.130.15
+  server: 172.111.130.6
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: 172.111.130.15
-- name: 🇷🇴 RO 03 - xiaohe
-  type: vmess
-  server: 172.111.130.8
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -33,10 +22,10 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇷🇴 RO 04 - xiaohe
+- name: 🇷🇴 RO 03 - xiaohe
   type: vmess
-  server: 172.111.130.6
-  port: 11371
+  server: 172.111.130.8
+  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
@@ -52,7 +41,6 @@ proxy-groups:
   - 🇷🇴 RO 01 - xiaohe
   - 🇷🇴 RO 02 - xiaohe
   - 🇷🇴 RO 03 - xiaohe
-  - 🇷🇴 RO 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -61,6 +49,5 @@ proxy-groups:
   - 🇷🇴 RO 01 - xiaohe
   - 🇷🇴 RO 02 - xiaohe
   - 🇷🇴 RO 03 - xiaohe
-  - 🇷🇴 RO 04 - xiaohe
 rules:
 - MATCH,PROXIES
