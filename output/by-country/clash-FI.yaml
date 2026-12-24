@@ -13,7 +13,7 @@ proxies:
   udp: true
 - name: 🇫🇮 FI 02 - xiaohe
   type: vmess
-  server: 107.149.35.15
+  server: 107.149.35.6
   port: 11371
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -21,18 +21,14 @@ proxies:
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: ''
+  servername: 107.149.35.6
 - name: 🇫🇮 FI 03 - xiaohe
-  type: vmess
-  server: 107.149.35.15
-  port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: ss
+  server: 65.109.214.14
+  port: 3036
+  cipher: chacha20-ietf-poly1305
+  password: oEIwqvy6WfbQ6Yze4IOb_16U-obRWY6w
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: ''
 proxy-groups:
 - name: PROXIES
   type: select
