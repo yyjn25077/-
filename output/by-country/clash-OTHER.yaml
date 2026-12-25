@@ -5,36 +5,38 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  type: vless
-  server: 172.67.156.147
-  port: 443
-  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
+  type: vmess
+  server: 104.19.250.20
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: jp3.yohototo.top
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /tyxyws#TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
+    path: /lMnsZUN4/
     headers:
-      Host: jp3.yohototo.top
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
-  server: 172.67.74.177
-  port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  server: 104.17.70.206
+  port: 8443
+  uuid: bb92a111-892e-48a9-ab64-18e263edd643
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: freenettunneling.sahanwickraramasinghe.tech
   network: ws
   ws-opts:
-    path: /
+    path: /?TELEGRAM--MARAMBASHI--MARAMBASHI--MARAMBASHI--MARAMBASHI?ed=2560
     headers:
-      Host: xx.jimobenpao.com
+      Host: freenettunneling.sahanwickraramasinghe.tech
 - name: 🌐 其他地区 (Other) 03 - xiaohe
   type: vless
-  server: icook.tw
+  server: 172.64.145.58
   port: 443
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   udp: true
@@ -47,19 +49,34 @@ proxies:
     headers:
       Host: xx.jimobenpao.com
 - name: 🌐 其他地区 (Other) 04 - xiaohe
+  type: vmess
+  server: 188.114.97.6
+  port: 80
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: false
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /ws?ed
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🌐 其他地区 (Other) 05 - xiaohe
   type: vless
-  server: xx.jimobenpao.com
+  server: 104.16.231.132
   port: 443
-  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  uuid: 73cb2e66-0fe3-463d-96b5-ddc2ffbb7050
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: xx.jimobenpao.com
+  servername: lay-prairie-corporation-lines.trycloudflare.com
   network: ws
   ws-opts:
-    path: /
+    path: /AXiiovrXQp
     headers:
-      Host: xx.jimobenpao.com
+      Host: lay-prairie-corporation-lines.trycloudflare.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -69,6 +86,7 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - xiaohe
   - 🌐 其他地区 (Other) 03 - xiaohe
   - 🌐 其他地区 (Other) 04 - xiaohe
+  - 🌐 其他地区 (Other) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -78,5 +96,6 @@ proxy-groups:
   - 🌐 其他地区 (Other) 02 - xiaohe
   - 🌐 其他地区 (Other) 03 - xiaohe
   - 🌐 其他地区 (Other) 04 - xiaohe
+  - 🌐 其他地区 (Other) 05 - xiaohe
 rules:
 - MATCH,PROXIES

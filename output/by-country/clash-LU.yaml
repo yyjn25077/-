@@ -12,6 +12,76 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
 - name: 🇱🇺 LU 02 - xiaohe
+  type: vless
+  server: cloudflare.182682.xyz
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇱🇺 LU 03 - xiaohe
+  type: vless
+  server: bestcf.030101.xyz
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇱🇺 LU 04 - xiaohe
+  type: vless
+  server: cu.877774.xyz
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇱🇺 LU 05 - xiaohe
+  type: vless
+  server: 104.17.145.43
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇱🇺 LU 06 - xiaohe
+  type: vless
+  server: 162.159.237.72
+  port: 443
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  udp: true
+  tls: true
+  skip-cert-verify: true
+  servername: xx.jimobenpao.com
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- name: 🇱🇺 LU 07 - xiaohe
   type: vmess
   server: 158.173.198.17
   port: 1270
@@ -22,17 +92,13 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- name: 🇱🇺 LU 03 - xiaohe
-  type: vmess
-  server: 158.173.198.8
-  port: 1270
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+- name: 🇱🇺 LU 08 - xiaohe
+  type: ss
+  server: 158.173.198.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: PROXIES
   type: select
@@ -41,6 +107,11 @@ proxy-groups:
   - 🇱🇺 LU 01 - xiaohe
   - 🇱🇺 LU 02 - xiaohe
   - 🇱🇺 LU 03 - xiaohe
+  - 🇱🇺 LU 04 - xiaohe
+  - 🇱🇺 LU 05 - xiaohe
+  - 🇱🇺 LU 06 - xiaohe
+  - 🇱🇺 LU 07 - xiaohe
+  - 🇱🇺 LU 08 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -49,5 +120,10 @@ proxy-groups:
   - 🇱🇺 LU 01 - xiaohe
   - 🇱🇺 LU 02 - xiaohe
   - 🇱🇺 LU 03 - xiaohe
+  - 🇱🇺 LU 04 - xiaohe
+  - 🇱🇺 LU 05 - xiaohe
+  - 🇱🇺 LU 06 - xiaohe
+  - 🇱🇺 LU 07 - xiaohe
+  - 🇱🇺 LU 08 - xiaohe
 rules:
 - MATCH,PROXIES
