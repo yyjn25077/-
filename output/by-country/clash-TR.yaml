@@ -16,25 +16,15 @@ proxies:
   skip-cert-verify: true
 - name: 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   type: vmess
-  server: 185.255.94.206
-  port: 64208
-  uuid: 73b02ddf-75c5-4692-86b0-3255375bd938
+  server: 144.225.242.98
+  port: 38199
+  uuid: bb8ace6a-a3ed-4f85-b507-147476c312e0
   alterId: 0
   cipher: auto
   udp: true
   tls: false
   skip-cert-verify: true
 - name: 🇹🇷 土耳其 (Turkey) 03 - xiaohe
-  type: vmess
-  server: 185.255.94.206
-  port: 64208
-  uuid: 73b02ddf-75c5-4692-86b0-3255375bd938
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   type: vmess
   server: 168.222.66.17
   port: 1270
@@ -45,17 +35,7 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇹🇷 土耳其 (Turkey) 05 - xiaohe
-  type: vmess
-  server: 144.225.242.98
-  port: 38199
-  uuid: bb8ace6a-a3ed-4f85-b507-147476c312e0
-  alterId: 0
-  cipher: auto
-  udp: true
-  tls: false
-  skip-cert-verify: true
-- name: 🇹🇷 土耳其 (Turkey) 06 - xiaohe
+- name: 🇹🇷 土耳其 (Turkey) 04 - xiaohe
   type: vmess
   server: 154.53.164.187
   port: 5117
@@ -75,8 +55,6 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -86,7 +64,5 @@ proxy-groups:
   - 🇹🇷 土耳其 (Turkey) 02 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 03 - xiaohe
   - 🇹🇷 土耳其 (Turkey) 04 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 05 - xiaohe
-  - 🇹🇷 土耳其 (Turkey) 06 - xiaohe
 rules:
 - MATCH,PROXIES
