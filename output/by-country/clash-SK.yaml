@@ -37,18 +37,6 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: ''
-- name: 🇸🇰 SK 04 - xiaohe
-  type: vless
-  server: 196.245.153.111
-  port: 443
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  udp: true
-  tls: true
-  skip-cert-verify: true
-  reality-opts:
-    public-key: 9zW5lTDbs9svY-lzlPp-pq0j2Sr6g031SY0E-3xSHDc
-  servername: 76574ct.nl8.h1clayd.click
-  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -57,7 +45,6 @@ proxy-groups:
   - 🇸🇰 SK 01 - xiaohe
   - 🇸🇰 SK 02 - xiaohe
   - 🇸🇰 SK 03 - xiaohe
-  - 🇸🇰 SK 04 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.google.com/generate_204
@@ -66,6 +53,5 @@ proxy-groups:
   - 🇸🇰 SK 01 - xiaohe
   - 🇸🇰 SK 02 - xiaohe
   - 🇸🇰 SK 03 - xiaohe
-  - 🇸🇰 SK 04 - xiaohe
 rules:
 - MATCH,PROXIES
